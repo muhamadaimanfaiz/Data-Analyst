@@ -76,7 +76,7 @@
           </p>
           <p>
             In my first term I founded <strong>KUGEM Volleyball Club</strong>, and alongside my studies I kept compliance records accurate for 60+ rental properties.
-            I'm building my SQL and Tableau skills through a personal project on London bike-hire data, and I'm looking for a <strong>graduate data analyst or business analyst role</strong> in London.
+            I recently finished a personal SQL and Tableau project on London bike-hire demand, and I'm looking for a <strong>graduate data analyst or business analyst role</strong> in London.
           </p>
         </div>
         <div class="story__photos reveal">
@@ -153,34 +153,21 @@
           </article>
           <article class="case reveal">
             <div class="case__media">
-              <div class="sql-card" aria-label="Example SQL query from the bike-hire project">
-<pre><span class="c">-- Busiest start stations, weekday mornings</span>
-<span class="k">WITH</span> am <span class="k">AS</span> (
-  <span class="k">SELECT</span> start_station,
-         <span class="f">COUNT</span>(*) <span class="k">AS</span> trips
-  <span class="k">FROM</span>   journeys
-  <span class="k">WHERE</span>  <span class="f">strftime</span>(<span class="s">'%w'</span>, start_time) <span class="k">BETWEEN</span> <span class="s">'1'</span> <span class="k">AND</span> <span class="s">'5'</span>
-    <span class="k">AND</span>  <span class="f">strftime</span>(<span class="s">'%H'</span>, start_time) <span class="k">BETWEEN</span> <span class="s">'07'</span> <span class="k">AND</span> <span class="s">'09'</span>
-  <span class="k">GROUP BY</span> start_station
-)
-<span class="k">SELECT</span> * <span class="k">FROM</span> am
-<span class="k">ORDER BY</span> trips <span class="k">DESC</span>
-<span class="k">LIMIT</span> 10;</pre>
-                <p class="sql-card__note">Illustrative query from the project. Results and dashboard coming soon.</p>
-              </div>
+              <a href="https://public.tableau.com/app/profile/muhamad.aiman.faiz/viz/LondonBike-HireDemandAnalysis/LondonBike-HireDemand17-31May2026TfLSantanderCycles432380journeys" target="_blank" rel="noopener"><img src="assets/img/bike-hire-dashboard.png" alt="Tableau Public dashboard of London bike-hire demand, 17 to 31 May 2026"></a>
             </div>
             <div class="case__body">
-              <p class="mono-label">Personal project · SQL &amp; Tableau · In progress</p>
+              <p class="mono-label">Personal project · SQL &amp; Tableau · Nov 2026</p>
               <h3>London Bike-Hire Demand Analysis</h3>
-              <p class="case__lead">When and where do Londoners use Santander Cycles? I'm analysing Transport for London's open journey data in SQL to find the demand patterns an operator would care about.</p>
-              <h4>What I'm doing</h4>
+              <p class="case__lead">Where and when does London's bike-hire scheme run short of bikes? I analysed two weeks of Transport for London's Santander Cycles journey data (17 to 31 May 2026) in SQL and presented the results in Tableau.</p>
+              <h4>What I did</h4>
               <ul class="ticks">
-              <li>Cleaning and validating journey records: converting date formats and removing duplicates and out-of-range trips</li>
-              <li>Finding demand by <strong>hour and weekday</strong>, the busiest start stations and the most popular routes</li>
-              <li>Using <strong>joins and common table expressions</strong> to compare morning departures and arrivals by station, which shows where bikes need rebalancing</li>
-              <li>Next step: a <strong>Tableau Public dashboard</strong> to present the findings</li>
+              <li>Cleaned <strong>436,202 journey records</strong> in SQLite through a reusable clean view, removing 3,822 invalid rows (rides under 1 minute or over 24 hours, or outside the date range)</li>
+              <li>Found two commuter peaks on working days, with <strong>3,334 journeys starting between 08:00 and 08:59</strong>, and corrected a misleading weekday comparison caused by uneven day counts and a bank holiday (Thursday, not Sunday, is the busiest day)</li>
+              <li>Used <strong>CTEs, joins and window functions</strong> to compare morning departures and arrivals, showing that the three Waterloo stations lose about <strong>300 bikes every working-day morning</strong> while Bank, St James's Square and Moorfields fill up</li>
+              <li>Recommended restocking Waterloo before 07:00 and clearing City docks during the morning rush</li>
             </ul>
-              <div class="tags"><span>SQL (SQLite)</span><span>CTEs &amp; joins</span><span>Data cleaning</span><span>Tableau</span><span>Open data</span></div>
+              <p><a href="https://public.tableau.com/app/profile/muhamad.aiman.faiz/viz/LondonBike-HireDemandAnalysis/LondonBike-HireDemand17-31May2026TfLSantanderCycles432380journeys" target="_blank" rel="noopener">Tableau dashboard</a> · <a href="https://github.com/muhamadaimanfaiz/london-bike-hire-sql" target="_blank" rel="noopener">SQL and write-up on GitHub</a></p>
+              <div class="tags"><span>SQL (SQLite)</span><span>CTEs &amp; joins</span><span>Window functions</span><span>Data cleaning</span><span>Tableau Public</span><span>Open data</span></div>
             </div>
           </article>
           <div class="more reveal">
@@ -357,8 +344,8 @@
         </div>
           <div class="skills reveal">
             <div class="skill-group"><h3>Analysis &amp; modelling</h3><ul><li>Financial modelling</li><li>NPV &amp; cash-flow analysis</li><li>Scenario &amp; sensitivity analysis</li><li>Multivariable analysis</li><li>Data cleaning &amp; validation</li></ul></div>
-            <div class="skill-group"><h3>Tools</h3><ul><li>Microsoft Excel (strong)</li><li>Python (working)</li><li>MATLAB (working)</li><li>PowerPoint &amp; Word</li></ul></div>
-            <div class="skill-group"><h3>Currently learning</h3><ul><li>SQL (SQLite)</li><li>Tableau</li></ul></div>
+            <div class="skill-group"><h3>Tools</h3><ul><li>SQL (SQLite: joins, CTEs, window functions)</li><li>Tableau Public</li><li>Microsoft Excel (strong)</li><li>Python (working)</li><li>MATLAB (working)</li><li>PowerPoint &amp; Word</li></ul></div>
+            <div class="skill-group"><h3>Currently learning</h3><ul><li>Python for data analysis</li></ul></div>
             <div class="skill-group"><h3>Business</h3><ul><li>Project finance</li><li>Strategic performance management</li><li>Stakeholder coordination</li><li>Technical reporting</li></ul></div>
             <div class="skill-group"><h3>Engineering software</h3><ul><li>Fusion 360</li><li>SolidWorks</li><li>Abaqus</li><li>ANSYS</li></ul></div>
             <div class="skill-group"><h3>Languages</h3><ul><li>English (IELTS 7.5)</li><li>Malay (native)</li><li>Mandarin (developing)</li></ul></div>
