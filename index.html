@@ -104,25 +104,21 @@
 
           <article class="case reveal">
             <div class="case__media">
-              <div class="gallery">
-                <img src="assets/img/bridge-cashflow.png" alt="Net cash flow and cumulative discounted cash flow over 25 years" class="gallery__main gallery__main--contain">
-                <div class="gallery__thumbs">
-                  <img src="assets/img/bridge-revenue.png" alt="Revenue mix over the operating period">
-                </div>
-              </div>
+              <a href="https://public.tableau.com/app/profile/muhamad.aiman.faiz/viz/LondonBike-HireDemandAnalysis/LondonBike-HireDemand17-31May2026TfLSantanderCycles432380journeys" target="_blank" rel="noopener"><img src="assets/img/bike-hire-dashboard.png" alt="Tableau Public dashboard of London bike-hire demand, 17 to 31 May 2026"></a>
             </div>
             <div class="case__body">
-              <p class="mono-label">CEGE0016 Finance &amp; Economics for Engineers · Team of 10 · 2026</p>
-              <h3>Singapore–Batam Bridge: 25-Year Financial Model</h3>
-              <p class="case__lead">Would a USD 800 million cross-border bridge pay for itself? We built a 25-year cash flow model covering construction, operating costs and four revenue streams, then tested how robust the answer was.</p>
+              <p class="mono-label">Personal project · SQL &amp; Tableau · Nov 2026</p>
+              <h3>London Bike-Hire Demand Analysis</h3>
+              <p class="case__lead">Where and when does London's bike-hire scheme run short of bikes? I analysed two weeks of Transport for London's Santander Cycles journey data (17 to 31 May 2026) in SQL and presented the results in Tableau.</p>
               <h4>What I did</h4>
               <ul class="ticks">
-              <li>Helped build the model forecasting <strong>annual cash flows, construction and O&amp;M costs</strong>, and toll and non-toll revenue from 19,713 opening daily vehicles</li>
-              <li>Applied <strong>NPV, cash-flow and scenario analysis</strong>. The base case gives an <strong>NPV of +US$ 152m at a 5% discount rate</strong>, with tolls making up about three-quarters of revenue</li>
-              <li>Wrote the team's <strong>mixed funding strategy</strong>: SPV equity, bank debt during construction, Viability Gap Funding, guarantees and Asian Development Bank support, then refinancing into long-term bonds</li>
-              <li>Assessed wider impacts on connectivity, trade and regional development</li>
+              <li>Cleaned <strong>436,202 journey records</strong> in SQLite through a reusable clean view, removing 3,822 invalid rows (rides under 1 minute or over 24 hours, or outside the date range)</li>
+              <li>Found two commuter peaks on working days, with <strong>3,334 journeys starting between 08:00 and 08:59</strong>, and corrected a misleading weekday comparison caused by uneven day counts and a bank holiday (Thursday, not Sunday, is the busiest day)</li>
+              <li>Used <strong>CTEs, joins and window functions</strong> to compare morning departures and arrivals, showing that the three Waterloo stations lose about <strong>300 bikes every working-day morning</strong> while Bank, St James's Square and Moorfields fill up</li>
+              <li>Recommended restocking Waterloo before 07:00 and clearing City docks during the morning rush</li>
             </ul>
-              <div class="tags"><span>Excel</span><span>Financial modelling</span><span>NPV</span><span>Scenario analysis</span><span>Project finance</span></div>
+              <p><a href="https://public.tableau.com/app/profile/muhamad.aiman.faiz/viz/LondonBike-HireDemandAnalysis/LondonBike-HireDemand17-31May2026TfLSantanderCycles432380journeys" target="_blank" rel="noopener">Tableau dashboard</a> · <a href="https://github.com/muhamadaimanfaiz/london-bike-hire-sql" target="_blank" rel="noopener">SQL and write-up on GitHub</a></p>
+              <div class="tags"><span>SQL (SQLite)</span><span>CTEs &amp; joins</span><span>Window functions</span><span>Data cleaning</span><span>Tableau Public</span><span>Open data</span></div>
             </div>
           </article>
           <article class="case reveal case--flip">
@@ -153,21 +149,25 @@
           </article>
           <article class="case reveal">
             <div class="case__media">
-              <a href="https://public.tableau.com/app/profile/muhamad.aiman.faiz/viz/LondonBike-HireDemandAnalysis/LondonBike-HireDemand17-31May2026TfLSantanderCycles432380journeys" target="_blank" rel="noopener"><img src="assets/img/bike-hire-dashboard.png" alt="Tableau Public dashboard of London bike-hire demand, 17 to 31 May 2026"></a>
+              <div class="gallery">
+                <img src="assets/img/bridge-cashflow.png" alt="Net cash flow and cumulative discounted cash flow over 25 years" class="gallery__main gallery__main--contain">
+                <div class="gallery__thumbs">
+                  <img src="assets/img/bridge-revenue.png" alt="Revenue mix over the operating period">
+                </div>
+              </div>
             </div>
             <div class="case__body">
-              <p class="mono-label">Personal project · SQL &amp; Tableau · Nov 2026</p>
-              <h3>London Bike-Hire Demand Analysis</h3>
-              <p class="case__lead">Where and when does London's bike-hire scheme run short of bikes? I analysed two weeks of Transport for London's Santander Cycles journey data (17 to 31 May 2026) in SQL and presented the results in Tableau.</p>
+              <p class="mono-label">CEGE0016 Finance &amp; Economics for Engineers · Team of 10 · 2026</p>
+              <h3>Singapore–Batam Bridge: 25-Year Financial Model</h3>
+              <p class="case__lead">Would a USD 800 million cross-border bridge pay for itself? We built a 25-year cash flow model covering construction, operating costs and four revenue streams, then tested how robust the answer was.</p>
               <h4>What I did</h4>
               <ul class="ticks">
-              <li>Cleaned <strong>436,202 journey records</strong> in SQLite through a reusable clean view, removing 3,822 invalid rows (rides under 1 minute or over 24 hours, or outside the date range)</li>
-              <li>Found two commuter peaks on working days, with <strong>3,334 journeys starting between 08:00 and 08:59</strong>, and corrected a misleading weekday comparison caused by uneven day counts and a bank holiday (Thursday, not Sunday, is the busiest day)</li>
-              <li>Used <strong>CTEs, joins and window functions</strong> to compare morning departures and arrivals, showing that the three Waterloo stations lose about <strong>300 bikes every working-day morning</strong> while Bank, St James's Square and Moorfields fill up</li>
-              <li>Recommended restocking Waterloo before 07:00 and clearing City docks during the morning rush</li>
+              <li>Helped build the model forecasting <strong>annual cash flows, construction and O&amp;M costs</strong>, and toll and non-toll revenue from 19,713 opening daily vehicles</li>
+              <li>Applied <strong>NPV, cash-flow and scenario analysis</strong>. The base case gives an <strong>NPV of +US$ 152m at a 5% discount rate</strong>, with tolls making up about three-quarters of revenue</li>
+              <li>Wrote the team's <strong>mixed funding strategy</strong>: SPV equity, bank debt during construction, Viability Gap Funding, guarantees and Asian Development Bank support, then refinancing into long-term bonds</li>
+              <li>Assessed wider impacts on connectivity, trade and regional development</li>
             </ul>
-              <p><a href="https://public.tableau.com/app/profile/muhamad.aiman.faiz/viz/LondonBike-HireDemandAnalysis/LondonBike-HireDemand17-31May2026TfLSantanderCycles432380journeys" target="_blank" rel="noopener">Tableau dashboard</a> · <a href="https://github.com/muhamadaimanfaiz/london-bike-hire-sql" target="_blank" rel="noopener">SQL and write-up on GitHub</a></p>
-              <div class="tags"><span>SQL (SQLite)</span><span>CTEs &amp; joins</span><span>Window functions</span><span>Data cleaning</span><span>Tableau Public</span><span>Open data</span></div>
+              <div class="tags"><span>Excel</span><span>Financial modelling</span><span>NPV</span><span>Scenario analysis</span><span>Project finance</span></div>
             </div>
           </article>
           <div class="more reveal">
